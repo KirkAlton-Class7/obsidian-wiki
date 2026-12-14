@@ -123,3 +123,7 @@ See `wiki-query` and `wiki-export` skills for how the filter is applied.
 ## Architecture Reference
 
 For the full pattern (three-layer architecture, page templates, project org), read `.skills/llm-wiki/SKILL.md`.
+
+## Repository intelligence
+
+See [.agents/rikb.md](.agents/rikb.md) for the repository knowledge base and skills.

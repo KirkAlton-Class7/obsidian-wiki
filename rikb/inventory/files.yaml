@@ -1,0 +1,16 @@
+revision: f087b16778f2b3a8de6392bf7a9acc5a05325e3d
+total: 150
+root_landmarks:
+  - LICENSE
+  - README.md
+file_groups:
+  - extension: .md
+    count: 67
+    kind: Markdown
+  - extension: .py
+    count: 10
+    kind: Python
+  - extension: .sh
+    count: 3
+    kind: shell
+reproduce: git ls-tree -r --name-only <revision>
